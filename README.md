@@ -1,0 +1,1 @@
+IMPORTANT NOTICE: I am not responsible for how you use this mod or if you get banned for using this mod in a PvP environment. Please note that if you use this mod to gain unfair advantages in DUST, you are likely to get banned.
